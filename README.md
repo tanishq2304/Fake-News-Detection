@@ -197,10 +197,6 @@ This project demonstrates the practical implementation of **Machine Learning** a
 
 # Author
 
-**Samarth Bhatnagar**
+**Tanishq Rastogi**
 
 B.Tech Computer Science Engineering
-
-GitHub: https://github.com/sxmarthh
-
-LinkedIn: https://www.linkedin.com/in/samarth-bhatnagar-811890318/
